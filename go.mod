@@ -6,13 +6,13 @@ require (
 	github.com/alexedwards/scs/sqlite3store v0.0.0-20261119174900-ed2e92329119
 	github.com/alexedwards/scs/v2 v2.9.0
 	github.com/asticode/go-astisub v0.45.0
-	github.com/bluenviron/gohlslib/v2 v2.4.8
-	github.com/coreos/go-oidc/v3 v3.21.0
+	github.com/bluenviron/gohlslib/v2 v2.4.9
+	github.com/coreos/go-oidc/v3 v3.22.0
 	github.com/go-jose/go-jose/v4 v4.1.9
 	golang.org/x/net v0.63.0
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sync v0.25.0
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
