@@ -8,7 +8,7 @@ COPY web/src/ ./src/
 COPY web/public/ ./public/
 RUN bun run build
 
-FROM --platform=$BUILDPLATFORM golang:1.27.4-alpine3.24 AS backend
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine3.24 AS backend
 WORKDIR /build
 COPY go.mod go.sum ./
 RUN go mod download
@@ -22,7 +22,7 @@ RUN --mount=type=cache,target=/root/.cache/go-build \
 # Alpine's FFmpeg package trails upstream; use the current static release.
 FROM mwader/static-ffmpeg:9.0.2-1 AS media-tools
 
-FROM alpine:3.24.4 AS runtime
+FROM alpine:3.25.0 AS runtime
 LABEL org.opencontainers.image.title="Restream" \
     org.opencontainers.image.description="A shared browser player for Stalker IPTV portals" \
     org.opencontainers.image.source="https://github.com/pushpinderbal/restream" \

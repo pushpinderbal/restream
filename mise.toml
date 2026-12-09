@@ -1,9 +1,9 @@
 [tools]
-air = "1.67.4"
+air = "1.67.5"
 bun = "1.4.5"
 ffmpeg = "9.0.2"
-go = "1.27.4"
-node = "26.13.1"
+go = "1.27.5"
+node = "26.15.0"
 
 [tasks.dev]
 description = "Run the local Go API and Vite UI with automatic reloads"
